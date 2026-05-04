@@ -1,0 +1,7 @@
+QQQ 투자판단기 간단 안내
+
+제작 목적: QQQ의 단기 위험도와 조정 후 관심도를 한 화면에서 보기 위한 보조 대시보드입니다.
+사용 방법: README.md를 따라 설치한 뒤 run_dashboard.bat을 더블클릭하세요.
+화면에서 Risk Score, Opportunity Score, Action Score를 확인하세요.
+이 프로그램은 매수/매도 추천 앱이 아닙니다.
+투자의 판단과 책임은 스스로에게 있습니다.
